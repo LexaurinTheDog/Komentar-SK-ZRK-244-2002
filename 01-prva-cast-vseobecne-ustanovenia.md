@@ -44,6 +44,11 @@ Odsek 5 rieši situáciu, keď miesto konania ešte nie je určené, ale strany 
 
 Príklad: Spor o zaplatenie kúpnej ceny za pozemok je arbitrabilný, keďže ide o peňažný nárok; spor o určenie, kto je vlastníkom toho istého pozemku, rozhodca rozhodnúť nemôže (ods. 3 písm. a).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/32/2024](https://obcan.justice.sk/content/public/item/d9e9c03b-ecdf-4a96-aef1-dbbf99a0654a) — 30. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-32-2024.md)
+  > „Na okraj najvyšší súd z dôvodu opatrnosti uvádza, že ak bolo zámerom dovolateľov predložiť také právne posúdenie § 1 ods. 3 písm. d) ZoRK, podľa ktorého by súvislosť medzi konkurzným a reštrukturalizačným konaním a sporom, ktorý vznikne v priebehu tohto konkurzného a reštrukturalizačného konania, pre účely posúdenia non-arbitrability nemusela byť vôbec daná, takýto široký výklad predmetného ustanovenia neprichádza do úvahy. Dôsledkom uplatnenia takéhoto právneho výkladu by bol absurdný záver, že akékoľvek prebiehajúce konkurzné alebo reštrukturalizačné konanie spôsobuje non arbitrabilitu sporu, čím by bola vylúčená právomoc rozhodcovského súdu vo všetkých sporoch. Ustanovenia ZoRK by sa stali v takomto prípade obsoletnými a v praxi neuplatniteľnými.“
+
 ### § 2 — Rozhodcovské konanie a konanie na súde
 
 **Znenie predpisu:**
@@ -351,6 +356,14 @@ Odsek 5 upravuje dohodu strán o predložení sporu stálemu rozhodcovskému sú
 Odsek 6 posilňuje transparentnosť: zriaďovateľ do 30. apríla zverejní na svojom webovom sídle správu o činnosti za predchádzajúci rok, najmä o počte začatých, ukončených a prebiehajúcich konaní, a poskytuje informácie orgánom dohľadu, dozoru a kontroly.
 
 Príklad: Obchodná spoločnosť nemôže zriadiť vlastný „rozhodcovský súd“; strany sa však môžu dohodnúť na rozhodcovi ad hoc alebo na stálom rozhodcovskom súde pri komore zriadenej zákonom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/124/2017](https://www.nsud.sk/data/att/904/540608.020ca6.pdf) — 13. 8. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-124-2017.md)
+  > „Rozhodcovský súd nie je zriadený priamo zo zákona, ale vzniká na základe rozhodnutia právnickej osoby vytvoriť takýto subjekt (orgán). Rozhodcovský súd nemožno vnímať ako samostatný právny subjekt, čo potvrdzuje konštrukcia vyššie citovaných ustanovení.“
+  >
+  > „Je evidentné, že ustanovenie § 12 ods. 1 zákona č. 244/2002 Z.z. o rozhodcovskom konaní hovorí o právnickej osobe, ktorá zriadi rozhodcovský súd a tento udržiava. Následne zriaďovateľ vydá štatút a rokovací poriadok. Organizácia činnosti rozhodcovského súdu je preto jednoznačne zverená právnickej osobe - zriaďovateľovi, ktorý ako jediný môže vystupovať v civilnom procese ako osoba s procesnou subjektivitou.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 12 ods. 1, podľa ktorého mohlo byť zriaďovateľom aj záujmové združenie právnických osôb; okruh zriaďovateľov bol neskôr zúžený.
 
 ### § 12a — Zoznam stálych rozhodcovských súdov
 

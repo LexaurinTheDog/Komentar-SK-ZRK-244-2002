@@ -42,6 +42,17 @@ Následky zrušenia upravuje § 43, lehotu § 41.
 
 Príklad: Rozhodca rozhodne aj o náhrade škody z inej zmluvy, než ktorá obsahovala rozhodcovskú doložku. Súd na žalobu zruší rozsudok len v tejto oddeliteľnej časti (ods. 1 písm. a) bod 3), ak žalovaný nedostatok právomoci včas namietal.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/32/2024](https://obcan.justice.sk/content/public/item/d9e9c03b-ecdf-4a96-aef1-dbbf99a0654a) — 30. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-32-2024.md)
+  > „Predmetom takého konania všeobecného súdu nie je vecná správnosť rozhodnutia rozhodcovského súdu vo veci samej.“
+  >
+  > „Súdy nižších inštancií sú povinné mať na zreteli dôvody na zrušenie rozhodcovského rozsudku počas celého konania o zrušenie rozhodcovského rozsudku, keďže predmet a rozsah prieskumu v tomto konaní je obmedzený taxatívnym výpočtom dôvodov podľa § 40 ods. 1 ZoRK. Dovolací súd osobitne zdôrazňuje, že považuje za neprípustný zásah do právomoci rozhodcovského súdu, ak príslušný súd zruší rozhodcovský rozsudok len z dôvodu jeho vecnej nesprávnosti bez jasnej identifikácie aspoň jedného z dôvodov na zrušenie rozhodcovského rozsudku podľa § 40 ods. 1 ZoRK.“
+  >
+  > „Keďže zrušenie rozhodcovského rozsudku je krajným prostriedkom nápravy pochybení v rozhodcovskom konaní, je dôvodné pri posudzovaní porušenia princípu rovnosti v rozhodcovskom konaní z pohľadu naplnenia dôvodu na zrušenie rozhodcovského rozsudku podľa § 40 ods. 1 písm. g) ZoRK prihliadať aj na relevanciu, resp. závažnosť tohto porušenia a tiež na to, či odstránenie tohto procesného pochybenia je spôsobilé ovplyvniť meritórne rozhodnutie rozhodcovského súdu.“
+- *NS SR* [4Obdo/23/2024](https://obcan.justice.sk/content/public/item/adf56174-47a4-44cb-9704-5899f433c73c) — 18. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-23-2024.md)
+  > „Pokiaľ zákon konkrétne stanovuje, čo je povinný účastník rozhodcovského konania, ktorý sa domáha zrušenia rozhodcovského rozsudku podľa § 40 ZoRK preukázať, nie je možné uvedenú povinnosť preniesť na druhú stranu sporu s odôvodnením, že ide o preukazovanie negatívnej skutočnosti. Účastník rozhodcovského konania, ktorý sa bude žalobou domáhať zrušenia rozhodcovského rozsudku je vždy povinný tvrdiť a zároveň preukázať dôvody, pre ktoré je možné rozhodcovský rozsudok zrušiť a ktoré sú uvedené v § 40 zákona č. 244/2002 Z. z. Len v prípade preukázanie takýchto dôvodov môže byť žalujúci účastník v konaní úspešný.“
+
 ### § 41 — Lehota na podanie žaloby
 
 **Znenie predpisu:**
@@ -57,6 +68,11 @@ Druhá veta upravuje vzťah k oprave rozsudku: ak účastník požiadal o opravu
 Lehota sa primerane uplatní aj na žalobu o zrušenie rozhodcovského uznesenia o nariadení predbežného opatrenia (§ 22d ods. 1).
 
 Príklad: Rozsudok bol doručený žalovanému 3. marca. Žalovaný 10. marca požiada o opravu chyby v počítaní; rozhodnutie o oprave mu je doručené 1. apríla. Lehota na žalobu o zrušenie plynie od 1. apríla.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/92/2020](https://obcan.justice.sk/content/public/item/ae644daa-df64-4c0b-af57-1e920b89ae73) — 30. 11. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-92-2020.md)
+  > „Na tomto pojednávaní žalobca skutkovo nevymedzoval dôvod, pre ktorý žiada rozhodcovský rozsudok zrušiť, iba skutkovo vymedzený dôvod v žalobe právne kvalifikoval. Táto okolnosť však nemala žiaden vplyv na lehotu uvedenú v § 41 ods. 1 ZoRK, pretože dôvod bol už uplatnený. Dovolací súd zdôrazňuje, že medzi podstatné náležitosti žaloby nepatrí právna kvalifikácia uplatneného práva (§ 132 CSP), pretože civilné sporové konanie je ovládané zásadou iura novit curia.“
 
 ### § 42 — Vylúčenie podania žaloby
 
@@ -90,6 +106,12 @@ Osobitnú situáciu, keď stály rozhodcovský súd, ktorý by mal vec znovu pre
 
 Príklad: Súd zruší rozsudok, pretože žalovaný nebol riadne predvolaný na pojednávanie. Rozhodcovská doložka platí ďalej; strany ustanovia nových rozhodcov a spor sa prejedná znovu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/137/2017](https://www.nsud.sk/data/att/679/537916.ef08ef.pdf) — 27. 9. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-137-2017.md)
+  > „Z § 43 ods. 1 zákona č. 244/2002 Z. z. jasne vyplýva, že ak súd zruší rozhodcovský rozsudok z dôvodov podľa § 40 písm. a) a c), pokračuje v konaní vo veci v rozsahu uvedenom v žalobe alebo v rozsahu uvedenom vo vzájomnej žalobe. Zákon č. 244/2002 Z. z. a ani iný právny predpis nestanovuje, že dôvod zrušenia rozhodcovského rozsudku musí byť vyslovený vo výroku súdneho rozhodnutia, a preto túto námietku žalovanej považuje dovolací súd za neopodstatnenú.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia účinného do 31. decembra 2014, v ktorom § 43 ods. 1 odkazoval na dôvody podľa § 40 písm. a) a c).
+
 #### ŠTVRTÁ HLAVA — Výkon tuzemského rozhodcovského rozsudku
 
 #### Tuzemský rozhodcovský rozsudok
@@ -111,6 +133,14 @@ Odsek 2 upravuje vykonateľnosť: právoplatný tuzemský rozhodcovský rozsudok
 V konsolidovanom znení nasleduje po § 44 priamo § 46, štvrtá hlava teda obsahuje len toto ustanovenie. Obrana povinného proti výkonu tuzemského rozsudku spočíva najmä v žalobe o zrušenie (§ 40), v rámci ktorej môže súd odložiť vykonateľnosť (§ 40 ods. 3).
 
 Príklad: Rozhodcovský rozsudok vydaný v konaní s miestom v Bratislave ukladá zaplatiť sumu do 15 dní od doručenia. Po márnom uplynutí lehoty podá oprávnený návrh na vykonanie exekúcie na základe tohto rozsudku.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4ECdo/179/2013](https://www.nsud.sk/data/att/f90/626332.1ea943.pdf) — 26. 5. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4ECdo-179-2013.md)
+  > „Tuzemský rozhodcovský rozsudok, ktorý sa stal právoplatným, je po uplynutí lehoty na plnenie v Slovenskej republike vykonateľný podľa osobitných predpisov“
+  >
+  > „Vzhľadom na vyššie uvedené je exekučný súd povinný nakladať s takýmto rozsudkom rovnako ako s rozsudkom všeobecného súdu. V opačnom prípade by porušil zásadu rovnocennosti a neprípustne by uplatnil rozdielny procesný postup v prípade, ak oprávnený uplatňuje svoje právo na základe exekučného titulu vydaného všeobecným súdom, a iný prístup, ak oprávnený uplatňuje svoje právo na základe exekučného titulu vydaného v rozhodcovskom konaní.“
+  *Poznámka:* Rozhodnutie vychádza z O. s. p. a zo znenia Exekučného poriadku účinného v čase rozhodovania (konanie o poverení súdneho exekútora).
 
 #### PIATA HLAVA — UZNANIE A VÝKON CUDZIEHO ROZHODCOVSKÉHO ROZSUDKU
 

@@ -42,6 +42,14 @@ Od zásady rovnosti sa strany nemôžu odchýliť dohodou ani prostredníctvom r
 
 Príklad: Ak rozhodca prihliadne na znalecký posudok predložený žalobcom bez toho, aby ho doručil žalovanému a umožnil mu vyjadriť sa, porušuje § 17.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/52/2021](https://obcan.justice.sk/content/public/item/9876249d-894a-4cde-a2a7-844926904584) — 27. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-52-2021.md)
+  > „Z tohto hľadiska pod zásadu rovnosti účastníkov konania v zmysle § 40 ods. 1 písm. g) vo väzbe na § 17 zákona č. 244/2002 Z. z. o rozhodcovskom konaní v znení do 31. decembra 2014 je možné subsumovať aj požiadavku na riadne odôvodnenie tuzemského rozhodcovského rozsudku.“
+  >
+  > „Porušenie zásady rovnosti účastníkov rozhodcovského konania z hľadiska preskúmateľnosti odôvodnenia tuzemského rozhodcovského rozsudku však možno konštatovať len celkom výnimočne a ojedinele, a to v prípadoch predstavujúcich extrémny zásah do práva na spravodlivý proces, (a to napríklad vtedy, ak by išlo o úplnú absenciu odôvodnenia rozhodcovského rozsudku, ktoré dohodou účastníkov nebolo z jeho náležitostí vylúčené, alebo o celkom chýbajúce zaoberanie sa pre vec zásadnými skutkovými a právnymi námietkami účastníka rozhodcovského konania), čo by v konkrétnych okolnostiach prípadu znamenalo takú intenzitu zásahu do práv dotknutého účastníka, že by došlo k úplnému popretiu alebo zjavnému porušeniu rovnosti účastníkov rozhodcovského konania.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 40 ods. 1 písm. g) účinného do 31. decembra 2014.
+
 ### § 17a — Námietky proti procesným vadám
 
 **Znenie predpisu:**
@@ -157,6 +165,12 @@ Odsek 4 upravuje formu rozhodnutia: o námietke rozhoduje rozhodcovský súd roz
 Odsek 5 ukladá rozhodcovskému súdu zastaviť konanie, ak zistí, že vec patrí do režimu osobitného zákona; tým sa dopĺňa vylúčenie spotrebiteľských sporov podľa § 1 ods. 4.
 
 Príklad: Žalovaný v žalobnej odpovedi uvedie, že doložku podpísal neoprávnený zamestnanec. Rozhodca uznesením námietku zamietne; žalovaný má 30 dní na návrh, aby o námietke rozhodol súd.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/26/2024](https://obcan.justice.sk/content/public/item/cf4329bf-17d2-4125-b18d-b6963762360d) — 31. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-26-2024.md)
+  > „Dovolací súd zhodne so súdom odvolacím konštatuje, že ak rozhodcovský súd o tejto námietke rozhodne rozhodcovským uznesením, účastník rozhodcovského konania, ktorý túto námietku podal, má v rukách opravný procesný inštitút, ktorý môže zvrátiť dôsledky tohto rozhodcovského uznesenia, a to, že môže do 30 dní po doručení rozhodcovského uznesenia podať návrh na všeobecný súd, aby rozhodol o jeho včas vznesenej námietke nedostatku právomoci rozhodcovského súdu. Pritom platí, že rozhodcovský súd môže počas rozhodovania o námietke pokračovať v rozhodcovskom konaní a vydať rozhodcovský rozsudok (§ 21 odsek 4 zákona o rozhodcovskom konaní). Proti rozhodnutiu všeobecného súdu o tejto námietke už nie je prípustný opravný prostriedok.“
+  *Poznámka:* K otázke, či rozhodnutie rozhodcovského súdu o právomoci zakladá prekážku res iudicata, sa neskôr vyjadril veľký senát NS SR (1VCdo/10/2025).
 
 ### § 22 — Predbežné opatrenia
 
@@ -579,6 +593,13 @@ Druhá veta upravuje osobitný prípad: právoplatný rozhodcovský rozsudok ukl
 Podanie žaloby o zrušenie rozsudku jeho právoplatnosť neruší (§ 40 ods. 3); súd môže len odložiť vykonateľnosť.
 
 Príklad: Rozhodcovský rozsudok uloží žalovanému uzavrieť so žalobcom zmluvu o budúcej kúpe podľa určených podmienok. Po nadobudnutí právoplatnosti rozsudok nahrádza prejav vôle žalovaného.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/289/2015](https://obcan.justice.sk/content/public/item/c39a02bc-3438-4a66-b3a7-24889b848634) — 9. 11. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-289-2015.md)
+  > „Osobitosť postavenia rozhodcovského súdu spočíva medzi iným v tom, že jeho právomoc vec prejednať a rozhodnúť sa odvodzuje od rozhodcovskej zmluvy.“
+  >
+  > „Rozhodcovská doložka, ktorá je absolútne neplatná v zmysle § 53 ods. 4 písm. r/ Občianskeho zákonníka, nemohla založiť právomoc rozhodcovského súdu na rozhodovanie sporov vyplývajúcich z úverovej zmluvy a pokiaľ tak rozhodcovský súd urobil, jeho rozhodnutie je paaktom bez právnej sily a záväznosti, ktoré nikdy nemohlo mať účinky právoplatného rozsudku v zmysle § 35 zákona č. 244/2002 Z.z. Z tohto dôvodu ani nemohlo založiť prekážku rei iudicatae v prejednávanej veci. Na tejto skutočnosti nič nemení ani to, že žalobkyňa v rozhodcovskom konaní nepostupovala v zmysle § 40 zákona č. 244/2002 Z.z.“
 
 ### § 36 — Oprava a výklad rozhodcovského rozsudku
 
