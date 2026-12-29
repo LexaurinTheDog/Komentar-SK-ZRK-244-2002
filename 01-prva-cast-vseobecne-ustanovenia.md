@@ -73,6 +73,12 @@ Odsek 3 rozširuje použitie odseku 2 a § 27 (súčinnosť súdu pri dokazovan�
 
 Príklad: Spoločnosť A podá žalobu na okresný súd; počas konania sa s protistranou dohodne na rozhodcovi. Po doručení písomnej dohody s rozhodcovskou zmluvou súd konanie zastaví a spor rozhodne rozhodca.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/216/2019](https://obcan.justice.sk/content/public/item/502a027c-6e8b-4b66-a983-e79ab69a110f) — 31. 10. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-216-2019.md)
+  > „Dovolací súd v zmysle namietaného poukazuje aj na dôvodovú správu k návrhu zákona o rozhodcovskom konaní s účinnosťou zákona k 1. marcu 2002, a to vo vzťahu k ustanoveniu § 2 kde sa uvádza : že niektorá zo zmluvných strán ako účastník rozhodcovského konania môže podať návrh na všeobecný súd na vydanie predbežného opatrenia. Takýto návrh nebude v zmysle odseku 2 v rozpore rozhodcovským konaním. Je tým vyjadrený princíp, zakotvený v čl. 9 Modelového zákona UNCITRAL, že akékoľvek predbežné opatrenia, ktoré môžu súdy vydať podľa procesných noriem, sú kompatibilné s rozhodcovskou zmluvou.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 2 ods. 2, ktoré pripúšťalo predbežné opatrenie súdu len pred začatím rozhodcovského konania; aktuálne znenie hovorí o neodkladnom opatrení a pripúšťa ho aj po začatí konania, kým nebol ustanovený rozhodca.
+
 #### DRUHÁ HLAVA — ROZHODCOVSKÁ ZMLUVA
 
 ### § 3 — Obsah rozhodcovskej zmluvy

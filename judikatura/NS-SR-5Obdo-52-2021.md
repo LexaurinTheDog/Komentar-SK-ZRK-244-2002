@@ -20,6 +20,15 @@
 
 *Poznámka:* Rozhodnutie vychádza zo znenia § 40 ods. 1 písm. g) účinného do 31. decembra 2014.
 
+**K § 34 — Forma a obsah rozhodcovského rozsudku:**
+
+> „Za súčasť procesného postupu rozhodcovského súdu v rozhodcovskom konaní je potrebné považovať aj odôvodnenie písomného vyhotovenia rozhodcovského rozsudku, pokiaľ nebolo dohodou účastníkov vylúčené“
+>
+> „Dovolací súd dospel k záveru, že preskúmateľnosť odôvodnenia rozhodcovského rozsudku je možné subsumovať pod zásadu rovnosti účastníkov rozhodcovského konania. Aj tu však musí prevažovať materiálny prístup súdu k ochrane práv nad formálnym, a preto z hľadiska nevyhnutného rešpektovania charakteru a špecifík rozhodcovského konania, jeho zmyslu a účelu, požiadavky kladené na odôvodenie rozhodcovského rozsudku (rozsah, podrobnosť, kvalitu) nemusia a ani nemajú byť totožné s tými, aké sú štandardne kladené na rozsudky všeobecných súdov.“
+
+*Poznámka:* Rozhodnutie označuje povinnosť odôvodnenia ako § 34 ods. 1 písm. g); v aktuálnom znení ide o § 34 ods. 2 písm. g).
+
 ## Citované v komentári
 
 - § 17 — Rovnosť účastníkov rozhodcovského konania — [02-druha-cast-priebeh-konania-a-rozhodnutie.md](../02-druha-cast-priebeh-konania-a-rozhodnutie.md)
+- § 34 — Forma a obsah rozhodcovského rozsudku — [02-druha-cast-priebeh-konania-a-rozhodnutie.md](../02-druha-cast-priebeh-konania-a-rozhodnutie.md)

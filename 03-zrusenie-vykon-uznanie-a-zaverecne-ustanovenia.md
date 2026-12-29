@@ -400,6 +400,12 @@ Odsek 4 uvoľňuje strany z viazanosti rozhodcovskou zmluvou, ktorá zakladá pr
 
 Príklad: Konanie pred rozhodcovským súdom pri obchodnej spoločnosti začalo v roku 2016 a rozsudok nebol doručený do konca roka. Konanie sa zastavilo; žalobca podal žalobu na okresný súd vo februári 2017 a zachoval si účinky pôvodného návrhu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/166/2018](https://obcan.justice.sk/content/public/item/b884651d-1973-4083-b99c-1f3662302d1c) — 6. 12. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-166-2018.md)
+  > „Pre úplnosť dovolací súd poznamenáva, že aj logickým výkladom za použitia argumentu a minori ad maius (od menšieho k väčšiemu) možno dospieť k záveru, že ak zákon (§ 7 ods. 2 CSP) výslovne ustanovuje, že súd spor prejedná a rozhodne, keď sa rozhodcovský súd odmietol sporom zaoberať, o to viac platí, že súd spor musí prejednať a rozhodnúť, ak zákon (§ 54 ods. 1 zákona č. 244/2002 Z.z.) rozhodcovskému súdu neumožňuje uskutočniť rozhodcovské konanie.“
+  *Poznámka:* Súd tu odkazuje na „§ 54 ods. 1“; z predchádzajúceho bodu odôvodnenia vyplýva, že ide o § 54c ods. 1 (zákaz uskutočňovať rozhodcovské konania po 31. decembri 2016).
+
 ### § 55 — Zrušovacie ustanovenie
 
 **Znenie predpisu:**

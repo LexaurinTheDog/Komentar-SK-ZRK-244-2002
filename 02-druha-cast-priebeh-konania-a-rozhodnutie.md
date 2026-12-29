@@ -328,6 +328,11 @@ Odsek 2 oddeľuje právne miesto konania od miesta vykonávania jednotlivých ú
 
 Príklad: Strany dohodnú miesto konania v Bratislave. Pre pohodlie svedkov sa výsluch uskutoční vo Viedni; rozsudok zostáva tuzemským a jeho zrušenie možno navrhnúť len na slovenskom súde (§ 40).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Ndc/6/2019](https://www.nsud.sk/data/att/3b8/522815.64b163.pdf) — 11. 7. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Ndc-6-2019.md)
+  > „Je zrejmé, že v danej veci nešlo o spotrebiteľské rozhodcovské konanie a preto pri určovaní výlučnej miestnej príslušnosti súdu bolo potrebné vychádzať (v zmysle prvej časti vety pred bodkočiarkou ustanovenia § 20 písm. e/ CSP) z miesta rozhodcovského konania, ktoré musí byť určené v súlade s ustanovením § 23 ods. 1 zákona č. 244/2002 Z.z.“
+
 ### § 24 — Jazyk rozhodcovského konania
 
 **Znenie predpisu:**
@@ -393,6 +398,13 @@ Odsek 4 ukladá účastníkom povinnosť spolupracovať s rozhodcovským súdom.
 Odsek 5 obsahuje dôležité záruky kontradiktórnosti: oznámenie o každom pojednávaní a zasadaní sa musí doručiť v dostatočnom predstihu, pri doručovaní do cudziny najmenej 30 dní vopred. Všetky listiny a informácie predložené jedným účastníkom sa bez zbytočného odkladu oznamujú ostatným a rovnako sa oznamuje obsah znaleckého posudku alebo listiny, o ktoré sa rozhodcovský súd môže opierať. Porušenie týchto povinností môže založiť dôvod na zrušenie rozsudku podľa § 40 ods. 1 písm. a) bodu 2.
 
 Príklad: Rozhodca nariadi pojednávanie s účastníkom so sídlom v Rakúsku a oznámenie mu doručí 20 dní vopred. Lehota podľa ods. 5 nebola dodržaná a pojednávanie treba odročiť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/32/2024](https://obcan.justice.sk/content/public/item/d9e9c03b-ecdf-4a96-aef1-dbbf99a0654a) — 30. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-32-2024.md)
+  > „Z pohľadu najvyššieho súdu odvolací súd vec správne právne posúdil, ak v intenciách prejednávanej veci nevzhliadol porušenie ustanovenia § 26 ods. 5 ZoRK ako dôvod na zrušenie rozhodcovského rozsudku podľa § 40 ods. 1 písm. g) ZoRK s poukazom na to, že žalobcovia namietali porušenie princípu kontradiktórnosti konania rozhodcovským súdom vo vzťahu ku dôkazu, na ktorom nebol rozsudok rozhodcovského súdu založený.“
+  >
+  > „Dovolací súd sumarizuje, že pri skúmaní naplnenia dôvodu na zrušenie rozhodcovského rozsudku podľa § 40 ods. 1 písm. g) ZoRK sa neprikláňa k formalistickému nazeraniu na porušenie princípu rovnosti, ale preferuje v súlade s aktuálnou judikatúrou ústavného súdu a Európskeho súdu pre ľudské práva vo vzťahu k princípu kontradiktórnosti konania menej rigidný prístup.“
 
 ### § 27 — Dokazovanie
 
@@ -577,6 +589,14 @@ Odsek 3 obsahuje fikciu miesta vydania: ak je miesto konania v Slovenskej republ
 Odsek 4 upravuje obsah výrokovej časti. Okrem výroku vo veci samej obsahuje výšku trov konania, určenie účastníka povinného ich uhradiť, prípadne pomer ich rozdelenia (k pojmu trov § 29). O trovách možno rozhodnúť aj samostatným rozsudkom po rozsudku vo veci samej. Výrok musí byť určitý a ak sa ukladá povinnosť plniť, musí sa určiť aj lehota na plnenie. Tieto požiadavky sú nevyhnutné pre vykonateľnosť — neurčitý výrok alebo výrok bez lehoty plnenia by vo výkone spôsoboval vážne problémy.
 
 Príklad: Výrok „Žalovaný je povinný zaplatiť žalobcovi 12 500 eur do 15 dní od doručenia tohto rozsudku a nahradiť mu trovy konania vo výške 1 800 eur v tej istej lehote“ spĺňa požiadavky ods. 4.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/52/2021](https://obcan.justice.sk/content/public/item/9876249d-894a-4cde-a2a7-844926904584) — 27. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-52-2021.md)
+  > „Za súčasť procesného postupu rozhodcovského súdu v rozhodcovskom konaní je potrebné považovať aj odôvodnenie písomného vyhotovenia rozhodcovského rozsudku, pokiaľ nebolo dohodou účastníkov vylúčené“
+  >
+  > „Dovolací súd dospel k záveru, že preskúmateľnosť odôvodnenia rozhodcovského rozsudku je možné subsumovať pod zásadu rovnosti účastníkov rozhodcovského konania. Aj tu však musí prevažovať materiálny prístup súdu k ochrane práv nad formálnym, a preto z hľadiska nevyhnutného rešpektovania charakteru a špecifík rozhodcovského konania, jeho zmyslu a účelu, požiadavky kladené na odôvodenie rozhodcovského rozsudku (rozsah, podrobnosť, kvalitu) nemusia a ani nemajú byť totožné s tými, aké sú štandardne kladené na rozsudky všeobecných súdov.“
+  *Poznámka:* Rozhodnutie označuje povinnosť odôvodnenia ako § 34 ods. 1 písm. g); v aktuálnom znení ide o § 34 ods. 2 písm. g).
 
 ### § 35 — Účinky rozhodcovského rozsudku
 

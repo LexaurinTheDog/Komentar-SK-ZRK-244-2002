@@ -24,7 +24,14 @@
 
 > „Na okraj najvyšší súd z dôvodu opatrnosti uvádza, že ak bolo zámerom dovolateľov predložiť také právne posúdenie § 1 ods. 3 písm. d) ZoRK, podľa ktorého by súvislosť medzi konkurzným a reštrukturalizačným konaním a sporom, ktorý vznikne v priebehu tohto konkurzného a reštrukturalizačného konania, pre účely posúdenia non-arbitrability nemusela byť vôbec daná, takýto široký výklad predmetného ustanovenia neprichádza do úvahy. Dôsledkom uplatnenia takéhoto právneho výkladu by bol absurdný záver, že akékoľvek prebiehajúce konkurzné alebo reštrukturalizačné konanie spôsobuje non arbitrabilitu sporu, čím by bola vylúčená právomoc rozhodcovského súdu vo všetkých sporoch. Ustanovenia ZoRK by sa stali v takomto prípade obsoletnými a v praxi neuplatniteľnými.“
 
+**K § 26 — Ústne pojednávanie a písomné konanie:**
+
+> „Z pohľadu najvyššieho súdu odvolací súd vec správne právne posúdil, ak v intenciách prejednávanej veci nevzhliadol porušenie ustanovenia § 26 ods. 5 ZoRK ako dôvod na zrušenie rozhodcovského rozsudku podľa § 40 ods. 1 písm. g) ZoRK s poukazom na to, že žalobcovia namietali porušenie princípu kontradiktórnosti konania rozhodcovským súdom vo vzťahu ku dôkazu, na ktorom nebol rozsudok rozhodcovského súdu založený.“
+>
+> „Dovolací súd sumarizuje, že pri skúmaní naplnenia dôvodu na zrušenie rozhodcovského rozsudku podľa § 40 ods. 1 písm. g) ZoRK sa neprikláňa k formalistickému nazeraniu na porušenie princípu rovnosti, ale preferuje v súlade s aktuálnou judikatúrou ústavného súdu a Európskeho súdu pre ľudské práva vo vzťahu k princípu kontradiktórnosti konania menej rigidný prístup.“
+
 ## Citované v komentári
 
 - § 40 — Dôvody na podanie žaloby — [03-zrusenie-vykon-uznanie-a-zaverecne-ustanovenia.md](../03-zrusenie-vykon-uznanie-a-zaverecne-ustanovenia.md)
 - § 1 — Predmet úpravy a rozsah pôsobnosti — [01-prva-cast-vseobecne-ustanovenia.md](../01-prva-cast-vseobecne-ustanovenia.md)
+- § 26 — Ústne pojednávanie a písomné konanie — [02-druha-cast-priebeh-konania-a-rozhodnutie.md](../02-druha-cast-priebeh-konania-a-rozhodnutie.md)
