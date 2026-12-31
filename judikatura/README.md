@@ -10,7 +10,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 12 rozhodnutí,
 | NS SR | [2Obdo/32/2024](NS-SR-2Obdo-32-2024.md) | 30. 9. 2025 | rozsudok | § 40; § 1; § 26 | [NS-SR-2Obdo-32-2024.md](NS-SR-2Obdo-32-2024.md) |
 | NS SR | [3Cdo/166/2018](NS-SR-3Cdo-166-2018.md) | 6. 12. 2018 | uznesenie | § 54c | [NS-SR-3Cdo-166-2018.md](NS-SR-3Cdo-166-2018.md) |
 | NS SR | [4Cdo/124/2017](NS-SR-4Cdo-124-2017.md) | 13. 8. 2018 | uznesenie | § 12 | [NS-SR-4Cdo-124-2017.md](NS-SR-4Cdo-124-2017.md) |
-| NS SR | [4ECdo/179/2013](NS-SR-4ECdo-179-2013.md) | 26. 5. 2014 | rozsudok | § 44 | [NS-SR-4ECdo-179-2013.md](NS-SR-4ECdo-179-2013.md) |
+| NS SR | [4ECdo/179/2013](NS-SR-4ECdo-179-2013.md) | 26. 5. 2014 | uznesenie | § 44 | [NS-SR-4ECdo-179-2013.md](NS-SR-4ECdo-179-2013.md) |
 | NS SR | [4Obdo/23/2024](NS-SR-4Obdo-23-2024.md) | 18. 2. 2026 | uznesenie | § 40 | [NS-SR-4Obdo-23-2024.md](NS-SR-4Obdo-23-2024.md) |
 | NS SR | [4Obdo/26/2024](NS-SR-4Obdo-26-2024.md) | 31. 3. 2025 | uznesenie | § 21 | [NS-SR-4Obdo-26-2024.md](NS-SR-4Obdo-26-2024.md) |
 | NS SR | [5Cdo/289/2015](NS-SR-5Cdo-289-2015.md) | 9. 11. 2016 | uznesenie | § 35 | [NS-SR-5Cdo-289-2015.md](NS-SR-5Cdo-289-2015.md) |

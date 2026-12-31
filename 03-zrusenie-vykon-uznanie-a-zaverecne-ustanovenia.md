@@ -53,6 +53,10 @@ Príklad: Rozhodca rozhodne aj o náhrade škody z inej zmluvy, než ktorá obsa
 - *NS SR* [4Obdo/23/2024](https://obcan.justice.sk/content/public/item/adf56174-47a4-44cb-9704-5899f433c73c) — 18. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-23-2024.md)
   > „Pokiaľ zákon konkrétne stanovuje, čo je povinný účastník rozhodcovského konania, ktorý sa domáha zrušenia rozhodcovského rozsudku podľa § 40 ZoRK preukázať, nie je možné uvedenú povinnosť preniesť na druhú stranu sporu s odôvodnením, že ide o preukazovanie negatívnej skutočnosti. Účastník rozhodcovského konania, ktorý sa bude žalobou domáhať zrušenia rozhodcovského rozsudku je vždy povinný tvrdiť a zároveň preukázať dôvody, pre ktoré je možné rozhodcovský rozsudok zrušiť a ktoré sú uvedené v § 40 zákona č. 244/2002 Z. z. Len v prípade preukázanie takýchto dôvodov môže byť žalujúci účastník v konaní úspešný.“
 
+**Dobové dôvody zrušenia rozhodcovského rozsudku.** Okresný súd pri zrušení rozsudku bankového rozhodcovského súdu označil za preukázané dôvody podľa vtedajších písmen c) a f). Vo vlastnom odôvodnení rozvinul najmä požiadavky na dohodu o rozhodcovskom konaní. Výhrady žalobcu k osobe rozhodcu preto nemožno v celom rozsahu vydávať za skutkové zistenia súdu.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 17. 10. 2013, [32Cb/232/2010](https://obcan.justice.sk/content/public/item/49050d6d-f28e-49f5-80bb-ecf03813501e), ECLI:SK:OSBA1:2013:1110243769.3.*
+
 ### § 41 — Lehota na podanie žaloby
 
 **Znenie predpisu:**
@@ -116,6 +120,10 @@ Príklad: Súd zruší rozsudok, pretože žalovaný nebol riadne predvolaný na
 
 #### Tuzemský rozhodcovský rozsudok
 
+**Pokračovanie po zrušení rozhodcovského rozsudku.** Okresný súd pokračoval podľa odseku 1 o nároku na náhradu škody vo výške 3 319,40 eura. Úspech pri zrušení rozhodcovského rozsudku sám osebe nepreukazoval zodpovednosť banky. Po posúdení dôkazov súd žalobu zamietol.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 7. 4. 2016, [32Cb/232/2010](https://obcan.justice.sk/content/public/item/bfcb1d96-ea74-448f-858e-1c559fbbb96a), ECLI:SK:OSBA1:2016:1110243769.7.*
+
 ### § 44
 
 **Znenie predpisu:**
@@ -136,11 +144,15 @@ Príklad: Rozhodcovský rozsudok vydaný v konaní s miestom v Bratislave uklad�
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [4ECdo/179/2013](https://www.nsud.sk/data/att/f90/626332.1ea943.pdf) — 26. 5. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4ECdo-179-2013.md)
+- *NS SR* [4ECdo/179/2013](https://www.nsud.sk/data/att/f90/626332.1ea943.pdf) — 26. 5. 2014, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4ECdo-179-2013.md)
   > „Tuzemský rozhodcovský rozsudok, ktorý sa stal právoplatným, je po uplynutí lehoty na plnenie v Slovenskej republike vykonateľný podľa osobitných predpisov“
   >
   > „Vzhľadom na vyššie uvedené je exekučný súd povinný nakladať s takýmto rozsudkom rovnako ako s rozsudkom všeobecného súdu. V opačnom prípade by porušil zásadu rovnocennosti a neprípustne by uplatnil rozdielny procesný postup v prípade, ak oprávnený uplatňuje svoje právo na základe exekučného titulu vydaného všeobecným súdom, a iný prístup, ak oprávnený uplatňuje svoje právo na základe exekučného titulu vydaného v rozhodcovskom konaní.“
   *Poznámka:* Rozhodnutie vychádza z O. s. p. a zo znenia Exekučného poriadku účinného v čase rozhodovania (konanie o poverení súdneho exekútora).
+
+**Vykonateľnosť pri neplatnej rozhodcovskej doložke.** V exekučnej veci 4ECdo/179/2013 posudzoval Najvyšší súd SR spotrebiteľskú úverovú zmluvu. Spotrebiteľka nemala možnosť osobitne vyjednať rozhodcovskú doložku. Súd ju v tomto prípade považoval za neprijateľnú a neplatnú. Keďže doložka nezaložila právomoc rozhodcovského súdu, nižšie súdy podľa dovolacieho súdu správne nepovažovali rozhodcovský rozsudok za vykonateľný exekučný titul. Dovolanie odmietol ako neprípustné.
+
+*NS SR, uznesenie 4ECdo/179/2013 z 26. mája 2014, ECLI:SK:NSSR:2014:4612208534.1, výrok a odôvodnenie k platnosti rozhodcovskej doložky vo veci BW-A/0112/0262.*
 
 #### PIATA HLAVA — UZNANIE A VÝKON CUDZIEHO ROZHODCOVSKÉHO ROZSUDKU
 

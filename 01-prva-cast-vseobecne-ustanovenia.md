@@ -99,6 +99,10 @@ Odsek 3 obsahuje interpretačné pravidlo: kde zákon odkazuje na dohodu strán 
 
 Príklad: Doložka „Všetky spory z tejto zmluvy rozhodne rozhodcovský súd X podľa svojho rokovacieho poriadku“ zahŕňa aj lehoty a spôsob ustanovenia rozhodcov podľa tohto poriadku a viaže aj banku, ktorej dodávateľ neskôr pohľadávku postúpil.
 
+**Určenie okruhu sporov.** Pri preskúmaní rozhodcovského rozsudku v spore s bankou súd rozlíšil dohodu o konkrétnom existujúcom spore a dohodu o budúcich sporoch. Ich počet môže zostať otvorený, ak je určený právny vzťah, z ktorého majú vzniknúť.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 17. 10. 2013, [32Cb/232/2010](https://obcan.justice.sk/content/public/item/49050d6d-f28e-49f5-80bb-ecf03813501e), ECLI:SK:OSBA1:2013:1110243769.3.*
+
 ### § 4 — Forma rozhodcovskej zmluvy
 
 **Znenie predpisu:**
@@ -132,6 +136,10 @@ Odseky 3 až 5 pojem písomnosti rozširujú. Forma je zachovaná, ak je zmluva 
 Odsek 6 umožňuje zhojiť nedostatok písomnej formy vyhlásením strán do zápisnice pred rozhodcom o podrobení sa právomoci rozhodcovského súdu; obsahom zápisnice musí byť rozhodcovská zmluva podľa § 3. Odsek 7 upravuje konkludentné podrobenie sa: ak žalobca v žalobe tvrdí existenciu rozhodcovskej zmluvy a žalovaný ju v žalobnej odpovedi doručenej rozhodcovskému súdu nenamietne, zmluva sa považuje za písomne uzavretú v rozsahu predmetu žaloby. Žalovaný, ktorý chce právomoc spochybniť, preto musí námietku vzniesť najneskôr v žalobnej odpovedi (porov. aj § 21 ods. 2).
 
 Príklad: Kupujúci pošle e-mailom objednávku s odkazom na obchodné podmienky predávajúceho obsahujúce rozhodcovskú doložku a predávajúci objednávku písomne potvrdí; forma podľa ods. 3 a 4 je zachovaná.
+
+**Forma a určitosť doložky.** Súd pri posudzovaní dohody o právomoci rozhodcovského súdu oddelil požiadavku písomnej formy podľa vtedajšej úpravy od požiadaviek na obsah právneho úkonu. Aj písomne zachytená doložka musí byť podľa jeho odôvodnenia určitá a zrozumiteľná.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 17. 10. 2013, [32Cb/232/2010](https://obcan.justice.sk/content/public/item/49050d6d-f28e-49f5-80bb-ecf03813501e), ECLI:SK:OSBA1:2013:1110243769.3.*
 
 ### § 5 — Platnosť rozhodcovskej zmluvy
 

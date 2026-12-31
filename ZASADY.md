@@ -90,7 +90,7 @@ Vyťažených bolo 15 judikatúrnych téz z 12 miestnych rozhodnutí.
 
 ### [§ 44](03-zrusenie-vykon-uznanie-a-zaverecne-ustanovenia.md)
 
-- *NS SR* [4ECdo/179/2013](judikatura/NS-SR-4ECdo-179-2013.md) ([plný text](https://www.nsud.sk/data/att/f90/626332.1ea943.pdf)) — 26. 5. 2014, rozsudok, citovaná pasáž
+- *NS SR* [4ECdo/179/2013](judikatura/NS-SR-4ECdo-179-2013.md) ([plný text](https://www.nsud.sk/data/att/f90/626332.1ea943.pdf)) — 26. 5. 2014, uznesenie, citovaná pasáž
   > „Tuzemský rozhodcovský rozsudok, ktorý sa stal právoplatným, je po uplynutí lehoty na plnenie v Slovenskej republike vykonateľný podľa osobitných predpisov“
   >
   > „Vzhľadom na vyššie uvedené je exekučný súd povinný nakladať s takýmto rozsudkom rovnako ako s rozsudkom všeobecného súdu. V opačnom prípade by porušil zásadu rovnocennosti a neprípustne by uplatnil rozdielny procesný postup v prípade, ak oprávnený uplatňuje svoje právo na základe exekučného titulu vydaného všeobecným súdom, a iný prístup, ak oprávnený uplatňuje svoje právo na základe exekučného titulu vydaného v rozhodcovskom konaní.“

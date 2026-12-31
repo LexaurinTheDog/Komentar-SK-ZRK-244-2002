@@ -621,6 +621,10 @@ Príklad: Rozhodcovský rozsudok uloží žalovanému uzavrieť so žalobcom zml
   >
   > „Rozhodcovská doložka, ktorá je absolútne neplatná v zmysle § 53 ods. 4 písm. r/ Občianskeho zákonníka, nemohla založiť právomoc rozhodcovského súdu na rozhodovanie sporov vyplývajúcich z úverovej zmluvy a pokiaľ tak rozhodcovský súd urobil, jeho rozhodnutie je paaktom bez právnej sily a záväznosti, ktoré nikdy nemohlo mať účinky právoplatného rozsudku v zmysle § 35 zákona č. 244/2002 Z.z. Z tohto dôvodu ani nemohlo založiť prekážku rei iudicatae v prejednávanej veci. Na tejto skutočnosti nič nemení ani to, že žalobkyňa v rozhodcovskom konaní nepostupovala v zmysle § 40 zákona č. 244/2002 Z.z.“
 
+**Rozsah účinkov výroku o plnení.** Rozhodcovský súd priznal plnenie z pôžičky a pri tom posúdil jej platnosť. Krajský súd preto potvrdil zastavenie konania o určenie neplatnosti pôžičky voči prvej odporkyni. Pri samostatnej záložnej zmluve nenašiel podklad pre záver, že sa posudzovala aj jej platnosť. V tejto časti zastavenie zrušil a vec vrátil.
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 30. 6. 2016, [16Co/803/2015](https://obcan.justice.sk/content/public/item/64b8d9d2-d1f9-41f3-a6eb-420d55585f1c), ECLI:SK:KSBB:2016:6713219311.1.*
+
 ### § 36 — Oprava a výklad rozhodcovského rozsudku
 
 **Znenie predpisu:**
